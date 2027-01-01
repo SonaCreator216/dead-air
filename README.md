@@ -4,7 +4,7 @@
 
 You're an angry orange cube, alone in a small ship, a long way from home. Fly to planets, dig, eat rocks, fix what breaks and call for help on the radio. Something might answer.
 
-A VR game for Quest 3, made by no signal. It's still being built, so expect bugs.
+A VR game for Quest 3 and 3S, made by no signal. It's still being built, so expect bugs.
 
 ## Install
 
